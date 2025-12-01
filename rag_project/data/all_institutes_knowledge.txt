@@ -1,0 +1,183 @@
+===========================================
+INSTITUTE 1: TECHNICAL INSTITUTE OF ADVANCED COMPUTING (TIAC)
+===========================================
+
+TIAC is a premier computer education institute established in 2011 offering courses in computer fundamentals, professional software development, programming, and industry-oriented technical skills.
+
+Courses:
+- Basic Computer Course
+- Advanced MS Office
+- Tally + GST
+- Python Full Stack
+- Java Full Stack
+- Web Designing
+- Data Science Foundations
+- C Programming + DS
+- C++ Programming
+- Photoshop + Illustrator
+- Digital Marketing
+
+Facilities:
+Smart classrooms, computer labs, 80 Mbps Wi-Fi, projector rooms, library with 2,000 books.
+
+Teaching Style:
+TIAC focuses on practical-based learning, weekly assignments, live projects, and certification exams.
+
+Placements:
+Local companies, small IT startups, and MSME-level organizations frequently recruit trained candidates from TIAC.
+
+===========================================
+INSTITUTE 2: GLOBAL COMPUTER ACADEMY (GCA)
+===========================================
+
+Global Computer Academy was formed in 2015 offering a wide range of multi-domain computing courses for beginners and professionals.
+
+Popular Programs:
+- Basic to Advanced Excel
+- MS-CIT (Computer Literacy)
+- Python Programming
+- Java OOP Concepts
+- Cloud Basics
+- Video Editing (Filmora, Premiere Pro)
+- Graphic Design (CorelDRAW, Photoshop)
+- Office Automation Suite
+
+Infrastructure:
+Dual-monitor systems, air-conditioned labs, 24×7 CCTV monitoring.
+
+Placement Support:
+Apprenticeship programs with local industries, internships for students, resume-building support.
+
+===========================================
+INSTITUTE 3: BRIGHT FUTURE TECHNOLOGY INSTITUTE (BFTI)
+===========================================
+
+Bright Future Technology Institute provides strong technical foundation for college students and job seekers.
+
+Courses:
+- C, C++
+- Java + Advanced Java
+- Python + Django
+- SQL + MySQL
+- DSA Training
+- Basic Hardware & Networking
+- Ethical Hacking Fundamentals
+- Typing Training
+
+Facilities & Learning:
+Practice labs, weekly mock coding tests, monthly hackathons.
+
+Placements:
+Small IT companies, web studios, mobile app startups recruit frequently.
+
+===========================================
+INSTITUTE 4: ALPHA INSTITUTE OF ENGINEERING & TECHNOLOGY (AIET)
+===========================================
+
+Alpha Institute of Engineering & Technology (AIET) was established in 2008. The institute offers engineering, management, and technical programs and is approved by AICTE.
+
+Departments:
+- CSE
+- ISE
+- E&C
+- Civil
+- Mechatronics
+- AI & ML
+
+Campus:
+25 smart classrooms, 10 computer labs, robotics lab, 3D printing workshop, 2 incubation centers, digital library, cafeteria, 600 Mbps Wi-Fi, sports complex.
+
+Industry Tie-ups:
+Microsoft, Cisco, Infosys Springboard, Oracle Academy, IIT Bombay.
+
+Placements:
+Highest package: ₹14.2 LPA  
+Average package: ₹4.1 LPA  
+
+Student Clubs:
+Alpha Coders Circle, Innovation Cell, Cyber Forensics Club.
+
+===========================================
+INSTITUTE 5: NATIONAL INSTITUTE OF TECHNOLOGY & MANAGEMENT (NITM)
+===========================================
+
+NITM is an autonomous higher-education institute founded in 2002.
+
+Programs:
+- B.Tech (CSE, ISE, ECE, Mechanical, Civil, EEE, Biotechnology)
+- M.Tech (Networks, VLSI, Structural)
+- MBA (HR, Finance, Analytics)
+- Diploma Engineering
+
+Facilities:
+32-acre campus, AI research hub, security lab, CNC workshop, 1000-seat digital library, bank & ATM inside campus.
+
+Research:
+DRDO, ISRO, DST-funded projects.
+
+Placements:
+Highest package: ₹22 LPA  
+Average: ₹5.2 LPA  
+Top recruiters: Amazon, Deloitte, Infosys, L&T, Cognizant.
+
+Student Clubs:
+Robotics Society, Green Energy Club, Start-up Forum.
+
+===========================================
+INSTITUTE 6: MODERN INSTITUTE OF SCIENCE & RESEARCH (MISAR)
+===========================================
+
+MISAR is known for practical learning and scientific research excellence.
+
+Programs:
+- B.Tech: CSE, ECE, IT, Mechanical, Electrical, AI-ML, Cybersecurity, Data Science
+- M.Tech: Embedded Systems, CSE, Digital Electronics
+- Diploma Programs
+- Certificate Courses: Python ML, Cloud AZ-900, Ethical Hacking
+
+Facilities:
+AI-smart classrooms, IoT lab, MATLAB simulation center, PCB prototyping, 100+ RTX GPU systems, seminar halls, digital library.
+
+Hostel:
+Capacity of 1300 students with gym, dining hall, study rooms.
+
+Research Projects:
+- AI Agriculture Systems
+- Healthcare Machine Learning
+- Smart City IoT
+- Drone Navigation Systems
+
+Placements:
+Highest: ₹16.8 LPA  
+Average: ₹4.8 LPA  
+Companies: Intel, Micron, Infosys, Cognizant.
+
+Student Clubs:
+IEEE, GDSC, AI Research Forum.
+
+===========================================
+INSTITUTE 7: PARAMOUNT COLLEGE OF ENGINEERING & MANAGEMENT (PCEM)
+===========================================
+
+PCEM focuses on technical education + industry-level skill development.
+
+Departments:
+CSE, AI-DS, ECE, Mechanical, Electrical, Cybersecurity, MBA.
+
+Infrastructure:
+Digital library (80,000+ e-books), 20 labs, IoT lab, 3D printing lab, CNC center, 800 Mbps Wi-Fi, 700-seat auditorium.
+
+Internships:
+Infosys Springboard, AWS Academy, Red Hat Academy, Palo Alto Cybersecurity.
+
+Placements:
+Highest: ₹13.5 LPA  
+Median: ₹4.2 LPA  
+Recruiters: TCS, Wipro, Bosch, KPMG, HCL, TechM.
+
+Extra Activities:
+TechnoFest, Car Design Club, Cultural Hub, Annual Sports.
+
+===========================================
+**END OF FILE**
+===========================================

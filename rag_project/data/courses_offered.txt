@@ -1,0 +1,58 @@
+ABC Institute of Technology offers a wide range of courses classified into Diploma, UG, PG, Certificate, and Short-Term Skill Training Programs.
+
+=== UNDERGRADUATE (B.Tech) COURSES ===
+1. B.Tech in Computer Science & Engineering:
+   Duration: 4 years
+   Key Domains: Algorithms, Data Structures, OS, DBMS, Computer Networks, Cloud, AI.
+   Labs: Full-stack development lab, cloud computing lab.
+   Career Paths: Software Engineer, Cloud Engineer, Full-stack Developer.
+
+2. B.Tech in Information Science & Engineering:
+   Focuses on data-driven computing, machine learning, and enterprise architecture.
+   Key Topics: Python, Data Analytics, Networking Security, NoSQL.
+
+3. B.Tech in Artificial Intelligence & Data Science:
+   Concentrates on deep learning, ML pipelines, NLP, big data systems, MLOps.
+   Labs: GPU computing lab.
+   Career Paths: Data Scientist, ML Engineer, AI Engineer.
+
+4. B.Tech in Cybersecurity & Digital Forensics:
+   Key Topics: Ethical Hacking, Network Security, Pen Testing, Forensic Investigation.
+   Labs: CEH Lab, Network Packet Analysis Lab.
+
+5. B.Tech in Electronics & Communication Engineering:
+   Key Topics: VLSI Design, Digital Circuits, Embedded Systems, Wireless Communication.
+
+6. B.Tech in Mechanical Engineering:
+   Domains: CAD/CAM, Robotics, Mechatronics, Thermodynamics.
+
+7. B.Tech in Electrical & Electronics Engineering:
+   Covers power systems, electric vehicles, industrial electronics.
+
+=== POSTGRADUATE (PG) COURSES ===
+1. M.Tech in Computer Science & Engineering:
+   Specializations: Cybersecurity, Data Analytics, Systems Engineering.
+
+2. MBA (Master of Business Administration):
+   Areas: HR, Marketing, Business Analytics, Finance.
+
+=== DIPLOMA COURSES ===
+1. Diploma in Computer Science Engineering.
+2. Diploma in Mechanical Engineering.
+3. Diploma in Electrical Engineering.
+
+=== CERTIFICATION COURSES ===
+1. AWS Cloud Practitioner Certification (40 hours)
+2. Red Hat Linux Certification (RHCSA / RHCE)
+3. Python Full-Stack Web Development (60 hours)
+4. Data Science with Python (80 hours)
+5. Ethical Hacking EC-Council CEH v12 Training
+6. AutoCAD & SolidWorks for Mechanical Design
+
+=== SHORT-TERM PROGRAMS ===
+1. Java Bootcamp (30 days)
+2. Mobile App Development using Flutter (45 days)
+3. UI/UX Design Fundamentals (25 days)
+4. Digital Marketing Essentials (20 days)
+
+Each course includes hands-on labs, placement support, and real-time project assignments ensuring job-readiness.

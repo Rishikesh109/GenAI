@@ -1,0 +1,26 @@
+# Current & Upcoming Batches Information
+
+## Python Full Stack Development
+- **Current Batch Duration:** 10 Nov 2024 – 10 Mar 2025
+- **Batch Details:** Evening batch, 7 PM – 9 PM, Monday to Friday.
+- **Next Batch Start Date:** 5 Jan 2025
+
+## Artificial Intelligence & Machine Learning
+- **Current Batch Duration:** 1 Dec 2024 – 30 Apr 2025
+- **Batch Details:** Morning batch, 7 AM – 9 AM, Monday to Saturday.
+- **Next Batch Start Date:** 20 Feb 2025
+
+## Data Science with Python
+- **Current Batch Duration:** 15 Nov 2024 – 28 Feb 2025
+- **Batch Details:** Weekend batch, 10 AM – 1 PM, Saturday & Sunday.
+- **Next Batch Start Date:** 10 Jan 2025
+
+## Power BI & Data Visualization
+- **Current Batch Duration:** 5 Dec 2024 – 5 Feb 2025
+- **Batch Details:** Regular batch, 11 AM – 1 PM, Monday to Friday.
+- **Next Batch Start Date:** 15 Jan 2025
+
+## Java Full Stack Development
+- **Current Batch Duration:** 25 Nov 2024 – 25 Apr 2025
+- **Batch Details:** Afternoon batch, 2 PM – 4 PM, Monday to Friday.
+- **Next Batch Start Date:** 1 Feb 2025

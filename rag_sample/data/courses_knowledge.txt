@@ -1,0 +1,41 @@
+# Computer Courses Knowledge Base
+
+## Python Full Stack Development
+- **Course Name:** Python Full Stack Development
+- **Duration:** 4 months
+- **Tutor:** Mr. Ramesh Kumar
+- **Tutor Details:** 10+ years experience in Python, Django, REST APIs, PostgreSQL.
+- **Packages Covered:** Core Python, Advanced Python, Django, MySQL, REST API, HTML, CSS, JavaScript.
+- **What You Will Learn:** Backend development, API building, full-stack apps, deployment, database management.
+
+## Artificial Intelligence & Machine Learning
+- **Course Name:** Artificial Intelligence & Machine Learning
+- **Duration:** 5 months
+- **Tutor:** Ms. Shreya Patil
+- **Tutor Details:** Data Scientist with 7+ years industry experience.
+- **Packages Covered:** NumPy, Pandas, Scikit-learn, TensorFlow, NLP, ML pipelines.
+- **What You Will Learn:** Supervised learning, deep learning, NLP, AI model building.
+
+## Data Science with Python
+- **Course Name:** Data Science with Python
+- **Duration:** 3.5 months
+- **Tutor:** Mr. Ajay Sharma
+- **Tutor Details:** Senior Data Analyst at TCS.
+- **Packages Covered:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn.
+- **What You Will Learn:** EDA, data cleaning, ML basics, dashboards.
+
+## Power BI & Data Visualization
+- **Course Name:** Power BI & Data Visualization
+- **Duration:** 2 months
+- **Tutor:** Mrs. Divya Rao
+- **Tutor Details:** BI Developer, Microsoft Certified.
+- **Packages Covered:** Power BI Desktop, DAX, Data Modelling.
+- **What You Will Learn:** Dashboard design, KPIs, data transformation, report automation.
+
+## Java Full Stack Development
+- **Course Name:** Java Full Stack Development
+- **Duration:** 5 months
+- **Tutor:** Mr. Arvind Shetty
+- **Tutor Details:** 12+ years experience in Java, Spring Boot, React.
+- **Packages Covered:** Core Java, Advanced Java, Spring Boot, MySQL, React.
+- **What You Will Learn:** Web apps, front-end + backend development, microservices basics.
